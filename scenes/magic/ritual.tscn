@@ -1,0 +1,211 @@
+[gd_scene format=3 uid="uid://doffl41j56xf3"]
+
+[ext_resource type="Script" uid="uid://ctro2smbyfekx" path="res://scenes/magic/ritual.gd" id="1_d565h"]
+[ext_resource type="Texture2D" uid="uid://divxrj3g7e2ce" path="res://addons/Kenney's Particle Pack/light_02.png" id="1_h1meq"]
+[ext_resource type="Texture2D" uid="uid://dstto1p7c6s1w" path="res://addons/Kenney's Particle Pack/magic_02.png" id="2_d565h"]
+[ext_resource type="Texture2D" uid="uid://iguy41px7aeb" path="res://addons/Kenney's Particle Pack/circle_03.png" id="3_27rwu"]
+
+[sub_resource type="Animation" id="Animation_h1meq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Images/Magic02:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Images:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Images/Light02:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1.071, 1.071)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Images/Circle03:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Images/Light02:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_d565h"]
+resource_name = "default"
+length = 5.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Images/Magic02:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 3.3370695]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Images:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1, 5.0000005, 5.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(1, 1), Vector2(1, 1), Vector2(1e-05, 1e-05)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Images/Light02:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(1.5000001, 2, 2.5000002, 3.0000002, 3.5000002, 4, 4.5, 5.0000005),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.071, 1.071), Vector2(1, 1), Vector2(1.37, 1.37), Vector2(1, 1), Vector2(1.35, 1.35), Vector2(1, 1), Vector2(1.355, 1.355), Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Images/Circle03:modulate")
+tracks/3/interp = 0
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1, 1.5000001, 2, 2.5000002, 3.0000002, 3.5000002, 4, 4.5, 5.0000005),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Images/Light02:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 5.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, -4.686209]
+}
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"deal_damage"
+}, {
+"args": [],
+"method": &"deal_damage"
+}, {
+"args": [],
+"method": &"deal_damage"
+}, {
+"args": [],
+"method": &"deal_damage"
+}, {
+"args": [],
+"method": &"deal_damage"
+}, {
+"args": [],
+"method": &"deal_damage"
+}, {
+"args": [],
+"method": &"deal_damage"
+}, {
+"args": [],
+"method": &"deal_damage"
+}, {
+"args": [],
+"method": &"queue_free"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_27rwu"]
+_data = {
+&"RESET": SubResource("Animation_h1meq"),
+&"default": SubResource("Animation_d565h")
+}
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_27rwu"]
+
+[node name="Ritual" type="Node2D" unique_id=1151220054]
+scale = Vector2(1.6098214, 1.6098214)
+script = ExtResource("1_d565h")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2060923760]
+libraries/ = SubResource("AnimationLibrary_27rwu")
+autoplay = &"default"
+
+[node name="Images" type="Node2D" parent="." unique_id=39395835]
+modulate = Color(0.6058241, 0.5964091, 3.85046e-07, 1)
+
+[node name="Light02" type="Sprite2D" parent="Images" unique_id=1319476421]
+scale = Vector2(1.071, 1.071)
+texture = ExtResource("1_h1meq")
+
+[node name="Magic02" type="Sprite2D" parent="Images" unique_id=1474682573]
+scale = Vector2(1.8087127, 1.8087127)
+texture = ExtResource("2_d565h")
+
+[node name="Circle03" type="Sprite2D" parent="Images" unique_id=860740397]
+scale = Vector2(0.90282005, 0.90282005)
+texture = ExtResource("3_27rwu")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1441140686]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=577788823]
+scale = Vector2(22.90514, 22.90514)
+shape = SubResource("CircleShape2D_27rwu")
+debug_color = Color(0.6784314, 0.4, 0.7921569, 0)

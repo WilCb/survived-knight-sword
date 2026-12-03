@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://cpkwp224x1qti"]
+
+[ext_resource type="PackedScene" uid="uid://b2yjim648nfbp" path="res://scenes/entities/enemies/enemy_base.tscn" id="1_8jhd2"]
+[ext_resource type="Texture2D" uid="uid://cmmwrr4efuf1f" path="res://addons/Tiny Swords/Factions/Knights/Troops/Pawn/Red/Pawn_Red.png" id="2_3gjlm"]
+[ext_resource type="PackedScene" uid="uid://whprisuy1fng" path="res://scenes/misc/meat.tscn" id="2_srao0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_srao0"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k3xjg"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1g87v"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mxnet"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_736xy"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_du588"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3gjlm"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(0, 192, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r732b"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(192, 192, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eg2na"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(384, 192, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4xjk"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(576, 192, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vm2qs"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(768, 192, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cm3ww"]
+atlas = ExtResource("2_3gjlm")
+region = Rect2(960, 192, 192, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r732b"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_srao0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k3xjg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1g87v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mxnet")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_736xy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_du588")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3gjlm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r732b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eg2na")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c4xjk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vm2qs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cm3ww")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[node name="Pawn" unique_id=1093532400 instance=ExtResource("1_8jhd2")]
+drop_items = Array[PackedScene]([ExtResource("2_srao0")])
+
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=84905270]
+position = Vector2(0, -26)
+sprite_frames = SubResource("SpriteFrames_r732b")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=2052207077]
+position = Vector2(0, -8)
+scale = Vector2(1.408428, 1.408428)
+
+[node name="FloatingDamageMarker" parent="." index="3" unique_id=178079221]
+position = Vector2(0, -56)

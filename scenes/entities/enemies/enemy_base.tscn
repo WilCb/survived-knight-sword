@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b2yjim648nfbp"]
+
+[ext_resource type="Script" uid="uid://cd4hmscptvjih" path="res://scenes/entities/enemies/enemy_base.gd" id="1_4ckys"]
+[ext_resource type="Script" uid="uid://7jyh1c4oux6q" path="res://scenes/entities/enemies/behaviors/follow_player.gd" id="2_2ufvl"]
+[ext_resource type="PackedScene" uid="uid://dcwqd6pc8qpnu" path="res://scenes/misc/skull.tscn" id="2_3io8r"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3io8r"]
+
+[node name="EnemyBase" type="CharacterBody2D" unique_id=1093532400 groups=["enemies"]]
+z_index = 2
+collision_layer = 4
+collision_mask = 5
+motion_mode = 1
+script = ExtResource("1_4ckys")
+death_prefab = ExtResource("2_3io8r")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=84905270]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2052207077]
+position = Vector2(0, -7)
+shape = SubResource("CircleShape2D_3io8r")
+
+[node name="FollowPlayer" type="Node" parent="." unique_id=1786077516]
+script = ExtResource("2_2ufvl")
+
+[node name="FloatingDamageMarker" type="Marker2D" parent="." unique_id=178079221]
+position = Vector2(0, -23)

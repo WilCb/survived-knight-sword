@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bjrihtbtvora1"]
+
+[ext_resource type="PackedScene" uid="uid://dcwqd6pc8qpnu" path="res://scenes/misc/skull.tscn" id="1_asub1"]
+
+[node name="BigSkull" unique_id=577332691 instance=ExtResource("1_asub1")]
+scale = Vector2(2, 2)

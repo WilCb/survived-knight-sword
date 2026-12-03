@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bnvtuw45r7fl7"]
+
+[ext_resource type="PackedScene" uid="uid://c3te8i1hrw1td" path="res://scenes/entities/Player/player.tscn" id="1_5xndj"]
+[ext_resource type="PackedScene" uid="uid://dspoej6hkqxji" path="res://scenes/UI/hud.tscn" id="2_3rkjm"]
+[ext_resource type="PackedScene" uid="uid://vrtsmmbudu3j" path="res://scenes/systems/mob_spawner.tscn" id="3_lyknc"]
+[ext_resource type="PackedScene" uid="uid://whprisuy1fng" path="res://scenes/misc/meat.tscn" id="4_j7v7t"]
+
+[node name="TestUi" type="Node2D" unique_id=221215507]
+
+[node name="Meat" parent="." unique_id=11660003 instance=ExtResource("4_j7v7t")]
+position = Vector2(382, 481)
+
+[node name="Meat2" parent="." unique_id=618640832 instance=ExtResource("4_j7v7t")]
+position = Vector2(296, 252)
+
+[node name="Meat3" parent="." unique_id=1380357037 instance=ExtResource("4_j7v7t")]
+position = Vector2(965, 252)
+
+[node name="Player" parent="." unique_id=818140224 instance=ExtResource("1_5xndj")]
+position = Vector2(576, 342)
+health = 100
+
+[node name="MobSpawner" parent="." unique_id=317667291 instance=ExtResource("3_lyknc")]
+
+[node name="HUD" parent="." unique_id=1979065370 instance=ExtResource("2_3rkjm")]

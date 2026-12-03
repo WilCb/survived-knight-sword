@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://vrtsmmbudu3j"]
+
+[ext_resource type="Script" uid="uid://bg5kpwcs353bk" path="res://scripts/system/mob_spawner.gd" id="1_5cobl"]
+[ext_resource type="PackedScene" uid="uid://w5lopmhjt1c8" path="res://scenes/entities/enemies/goblin/goblin.tscn" id="2_1eck7"]
+[ext_resource type="PackedScene" uid="uid://cpkwp224x1qti" path="res://scenes/entities/enemies/Pawn/pawn.tscn" id="3_o6fcw"]
+[ext_resource type="PackedScene" uid="uid://bfm5yjfopgxo5" path="res://scenes/entities/enemies/sheep/sheep.tscn" id="4_gy6p0"]
+
+[sub_resource type="Curve2D" id="Curve2D_ka5bf"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -59, -107, 0, 0, 0, 0, 1287, -124, 0, 0, 0, 0, 1286, 733, 0, 0, 0, 0, -61, 728, 0, 0, 0, 0, -59, -107)
+}
+point_count = 5
+
+[node name="MobSpawner" type="Node2D" unique_id=317667291]
+script = ExtResource("1_5cobl")
+creatures = Array[PackedScene]([ExtResource("2_1eck7"), ExtResource("3_o6fcw"), ExtResource("4_gy6p0")])
+
+[node name="Path2D" type="Path2D" parent="." unique_id=1116789638]
+curve = SubResource("Curve2D_ka5bf")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=635464648]
+unique_name_in_owner = true
+position = Vector2(-59, -107)
+rotation = -0.012629343

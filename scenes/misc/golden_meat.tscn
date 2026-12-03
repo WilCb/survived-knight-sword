@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://oca8ed0s1g8k"]
+
+[ext_resource type="PackedScene" uid="uid://whprisuy1fng" path="res://scenes/misc/meat.tscn" id="1_lhmq3"]
+
+[node name="GoldenMeat" unique_id=11660003 instance=ExtResource("1_lhmq3")]
+self_modulate = Color(1, 0.8833333, 0, 1)
+z_index = 2
+y_sort_enabled = true

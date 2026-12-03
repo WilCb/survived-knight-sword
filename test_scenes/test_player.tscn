@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bdylv46w2xogm"]
+
+[ext_resource type="PackedScene" uid="uid://cpkwp224x1qti" path="res://scenes/entities/enemies/Pawn/pawn.tscn" id="2_o0hwi"]
+[ext_resource type="PackedScene" uid="uid://c3te8i1hrw1td" path="res://scenes/entities/Player/player.tscn" id="2_uwqxd"]
+
+[node name="TestPlayer" type="Node2D" unique_id=1218785224]
+y_sort_enabled = true
+
+[node name="Player" parent="." unique_id=818140224 instance=ExtResource("2_uwqxd")]
+position = Vector2(182, 388)
+
+[node name="Pawn" parent="." unique_id=1093532400 instance=ExtResource("2_o0hwi")]
+position = Vector2(245, 384)

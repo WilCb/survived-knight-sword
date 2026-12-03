@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://dspoej6hkqxji"]
+
+[ext_resource type="Texture2D" uid="uid://bwlesog20mso5" path="res://addons/Tiny Swords/UI/Ribbons/Ribbon_Yellow_3Slides.png" id="1_c4vmg"]
+[ext_resource type="Script" uid="uid://bcbuo4dsog371" path="res://scripts/hud.gd" id="1_rd3kb"]
+[ext_resource type="Texture2D" uid="uid://5suqbnog27dm" path="res://addons/Tiny Swords/Resources/Resources/M_Idle_(NoShadow).png" id="3_y5tme"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_18exe"]
+font_size = 32
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lyknc"]
+texture = ExtResource("1_c4vmg")
+texture_margin_left = 48.0
+texture_margin_top = 8.0
+texture_margin_right = 48.0
+texture_margin_bottom = 24.0
+axis_stretch_horizontal = 2
+
+[sub_resource type="LabelSettings" id="LabelSettings_y5tme"]
+font_size = 24
+font_color = Color(0, 0, 0, 1)
+outline_size = 8
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_18exe"]
+atlas = ExtResource("3_y5tme")
+region = Rect2(40, 56, 56, 40)
+
+[node name="HUD" type="CanvasLayer" unique_id=1979065370]
+script = ExtResource("1_rd3kb")
+
+[node name="TimerLabel" type="Label" parent="." unique_id=218408455]
+unique_name_in_owner = true
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -23.0
+offset_top = 33.0
+offset_right = 23.0
+offset_bottom = 56.0
+grow_horizontal = 2
+text = "08:00 "
+label_settings = SubResource("LabelSettings_18exe")
+
+[node name="Panel" type="Panel" parent="." unique_id=682401126]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -296.0
+offset_top = 12.0
+offset_right = -10.0
+offset_bottom = 110.0
+grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxTexture_lyknc")
+
+[node name="GoldLabel" type="Label" parent="Panel" unique_id=1279339275]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 7.0
+offset_top = -20.0
+offset_right = 93.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "50000 Gold"
+
+[node name="MeatLabel" type="Label" parent="Panel" unique_id=2095162987]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.0
+offset_top = -41.0
+offset_right = 96.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "10"
+label_settings = SubResource("LabelSettings_y5tme")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Panel" unique_id=1082969025]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 19.0
+offset_right = 124.0
+offset_bottom = 59.0
+texture = SubResource("AtlasTexture_18exe")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cl3hs06e0m0rk"]
+
+[ext_resource type="PackedScene" uid="uid://whprisuy1fng" path="res://scenes/misc/meat.tscn" id="1_h2o7n"]
+[ext_resource type="PackedScene" uid="uid://c3te8i1hrw1td" path="res://scenes/entities/Player/player.tscn" id="2_3q067"]
+
+[node name="TestMeat" type="Node2D" unique_id=1870035086]
+
+[node name="Meat" parent="." unique_id=11660003 instance=ExtResource("1_h2o7n")]
+position = Vector2(510, 421)
+
+[node name="Meat2" parent="." unique_id=2043182078 instance=ExtResource("1_h2o7n")]
+position = Vector2(684, 171)
+
+[node name="Player" parent="." unique_id=818140224 instance=ExtResource("2_3q067")]
+position = Vector2(256, 238)
+health = 70

@@ -1,0 +1,254 @@
+[gd_scene format=3 uid="uid://c3te8i1hrw1td"]
+
+[ext_resource type="Script" uid="uid://cxirmkm8n7idv" path="res://scenes/entities/Player/player.gd" id="1_1kbk7"]
+[ext_resource type="Texture2D" uid="uid://nxyl7rjyr5hb" path="res://addons/Tiny Swords/Factions/Knights/Troops/Warrior/Blue/Warrior_Blue.png" id="1_6kifm"]
+[ext_resource type="PackedScene" uid="uid://bjrihtbtvora1" path="res://scenes/misc/big_skull.tscn" id="2_ewbqj"]
+[ext_resource type="PackedScene" uid="uid://doffl41j56xf3" path="res://scenes/magic/ritual.tscn" id="2_i5r0j"]
+
+[sub_resource type="Animation" id="Animation_uwqxd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2i(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_gqjuk"]
+resource_name = "attack_down_1"
+length = 0.6
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 4), Vector2i(1, 4), Vector2i(2, 4), Vector2i(3, 4), Vector2i(4, 4), Vector2i(5, 4)]
+}
+
+[sub_resource type="Animation" id="Animation_c4h5g"]
+resource_name = "attack_down_2"
+length = 0.6
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 5), Vector2i(1, 5), Vector2i(2, 5), Vector2i(3, 5), Vector2i(4, 5), Vector2i(5, 5)]
+}
+
+[sub_resource type="Animation" id="Animation_1kbk7"]
+resource_name = "attack_side_1"
+length = 0.6
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 2), Vector2i(1, 2), Vector2i(2, 2), Vector2i(3, 2), Vector2i(4, 2), Vector2i(5, 2)]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.3),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"deal_damage"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_uiqp4"]
+resource_name = "attack_side_2"
+length = 0.6
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 3), Vector2i(1, 3), Vector2i(2, 3), Vector2i(3, 3), Vector2i(4, 3), Vector2i(5, 3)]
+}
+
+[sub_resource type="Animation" id="Animation_hvfru"]
+resource_name = "attack_up_1"
+length = 0.6
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 6), Vector2i(1, 6), Vector2i(2, 6), Vector2i(3, 6), Vector2i(4, 6), Vector2i(5, 6)]
+}
+
+[sub_resource type="Animation" id="Animation_a06cl"]
+resource_name = "attack_up_2"
+length = 0.6
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 7), Vector2i(1, 7), Vector2i(2, 7), Vector2i(3, 7), Vector2i(4, 7), Vector2i(5, 7)]
+}
+
+[sub_resource type="Animation" id="Animation_o0hwi"]
+resource_name = "idle"
+length = 0.6
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(3, 0), Vector2i(4, 0), Vector2i(5, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_3kcd0"]
+resource_name = "run"
+length = 0.6
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1), Vector2i(3, 1), Vector2i(4, 1), Vector2i(5, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rygmi"]
+_data = {
+&"RESET": SubResource("Animation_uwqxd"),
+&"attack_down_1": SubResource("Animation_gqjuk"),
+&"attack_down_2": SubResource("Animation_c4h5g"),
+&"attack_side_1": SubResource("Animation_1kbk7"),
+&"attack_side_2": SubResource("Animation_uiqp4"),
+&"attack_up_1": SubResource("Animation_hvfru"),
+&"attack_up_2": SubResource("Animation_a06cl"),
+&"idle": SubResource("Animation_o0hwi"),
+&"run": SubResource("Animation_3kcd0")
+}
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_i5r0j"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ykoo8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ewbqj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i5r0j"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_txxmm"]
+bg_color = Color(1, 0, 0.101960786, 1)
+
+[node name="Player" type="CharacterBody2D" unique_id=818140224 groups=["player"]]
+z_index = 2
+collision_layer = 2
+motion_mode = 1
+script = ExtResource("1_1kbk7")
+ritual_damage = 2
+ritual_interval = 10.0
+ritual_scene = ExtResource("2_i5r0j")
+death_prefab = ExtResource("2_ewbqj")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=91113177]
+libraries/ = SubResource("AnimationLibrary_rygmi")
+autoplay = &"idle"
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=22645969]
+position = Vector2(0, -32)
+texture = ExtResource("1_6kifm")
+hframes = 6
+vframes = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=922611719]
+position = Vector2(0, -10.000003)
+scale = Vector2(1.4959264, 1.4959264)
+shape = SubResource("CircleShape2D_i5r0j")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=799729766]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=756448780]
+position = Vector2(0, -23)
+scale = Vector2(10.524511, 10.524511)
+shape = SubResource("CircleShape2D_ykoo8")
+debug_color = Color(0.92941177, 0.24705882, 0.25882354, 0)
+
+[node name="Hurtbox" type="Area2D" parent="." unique_id=1922355225]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=1610277513]
+position = Vector2(0, -28)
+scale = Vector2(3.149145, 3.149145)
+shape = SubResource("CircleShape2D_ewbqj")
+debug_color = Color(0.5137255, 0.49019608, 0.80784315, 0)
+
+[node name="HealthProgressBar" type="ProgressBar" parent="." unique_id=859212443]
+offset_left = -46.0
+offset_top = 3.0
+offset_right = 50.0
+offset_bottom = 14.0
+theme_override_styles/background = SubResource("StyleBoxFlat_i5r0j")
+theme_override_styles/fill = SubResource("StyleBoxFlat_txxmm")
+value = 27.0
+rounded = true
+show_percentage = false

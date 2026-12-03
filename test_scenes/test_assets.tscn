@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://dq11wq46fi5vp"]
+
+[ext_resource type="Texture2D" uid="uid://bodsge32mlk40" path="res://addons/Tiny Swords/Terrain/Ground/Shadows.png" id="1_n0vg8"]
+[ext_resource type="Texture2D" uid="uid://bg3vf2ixd560h" path="res://addons/Tiny Swords/Terrain/Ground/Tilemap_Elevation.png" id="2_wd7rd"]
+[ext_resource type="Texture2D" uid="uid://00yxdq5hnmaj" path="res://addons/Tiny Swords/Terrain/Ground/Tilemap_Flat.png" id="3_5wat7"]
+[ext_resource type="Texture2D" uid="uid://dw3bfetug5g4a" path="res://addons/Tiny Swords/Terrain/Bridge/Bridge_All.png" id="4_scyme"]
+[ext_resource type="Texture2D" uid="uid://dpowtadm8o788" path="res://addons/Tiny Swords/Terrain/Water/Water.png" id="5_0151m"]
+[ext_resource type="Texture2D" uid="uid://1knwog8whaed" path="res://addons/Tiny Swords/Terrain/Water/Rocks/Rocks_01.png" id="6_me7gp"]
+[ext_resource type="Texture2D" uid="uid://d0vplie6ugrqi" path="res://addons/Tiny Swords/Terrain/Water/Rocks/Rocks_02.png" id="7_tbbw6"]
+[ext_resource type="Texture2D" uid="uid://dk7dab74u38d5" path="res://addons/Tiny Swords/Terrain/Water/Rocks/Rocks_03.png" id="8_41lms"]
+[ext_resource type="Texture2D" uid="uid://oyh7um3iajoo" path="res://addons/Tiny Swords/Terrain/Water/Rocks/Rocks_04.png" id="9_fej0b"]
+[ext_resource type="Texture2D" uid="uid://cmyhqn1kj48nj" path="res://addons/Tiny Swords/Terrain/Water/Foam/Foam.png" id="10_vg6np"]
+[ext_resource type="Texture2D" uid="uid://nxyl7rjyr5hb" path="res://addons/Tiny Swords/Factions/Knights/Troops/Warrior/Blue/Warrior_Blue.png" id="11_ss8kk"]
+[ext_resource type="Texture2D" uid="uid://3s43r0yqm5gt" path="res://addons/Tiny Swords/UI/Pointers/01.png" id="12_u3vga"]
+[ext_resource type="Texture2D" uid="uid://c7oa20pc411ye" path="res://addons/Tiny Swords/UI/Pointers/02.png" id="13_fv5yn"]
+[ext_resource type="Texture2D" uid="uid://b5jdvmfhpmtv1" path="res://addons/Tiny Swords/UI/Pointers/03.png" id="14_a2mi1"]
+[ext_resource type="Texture2D" uid="uid://bhtrxsn755led" path="res://addons/Tiny Swords/UI/Pointers/04.png" id="15_3ec6l"]
+[ext_resource type="Texture2D" uid="uid://dbwj45iwwob2i" path="res://addons/Tiny Swords/UI/Pointers/05.png" id="16_7615t"]
+[ext_resource type="Texture2D" uid="uid://0j3opu4wgfmk" path="res://addons/Tiny Swords/UI/Pointers/06.png" id="17_mgrb8"]
+[ext_resource type="Texture2D" uid="uid://b2loytb5yxn3d" path="res://addons/Tiny Swords/Factions/Goblins/Troops/Torch/Blue/Torch_Blue.png" id="18_3vkip"]
+[ext_resource type="Texture2D" uid="uid://bktujrw7fnhnl" path="res://addons/Tiny Swords/Factions/Goblins/Troops/Torch/Purple/Torch_Purple.png" id="19_x2fgt"]
+[ext_resource type="Texture2D" uid="uid://d7cu8ie8yjjc" path="res://addons/Tiny Swords/Factions/Goblins/Troops/Torch/Red/Torch_Red.png" id="20_251vh"]
+[ext_resource type="Texture2D" uid="uid://c7oag8fcvgumq" path="res://addons/Tiny Swords/Factions/Goblins/Troops/Torch/Yellow/Torch_Yellow.png" id="21_bh358"]
+[ext_resource type="Texture2D" uid="uid://d28ckrtt7i4mv" path="res://addons/Tiny Swords/Factions/Goblins/Troops/TNT/Dynamite/Dynamite.png" id="22_bgdl8"]
+[ext_resource type="Texture2D" uid="uid://1n7ae3g6rie0" path="res://addons/Tiny Swords/Factions/Goblins/Troops/TNT/Red/TNT_Red.png" id="23_3f2pm"]
+[ext_resource type="Texture2D" uid="uid://bm1m51nc5b0p4" path="res://addons/Tiny Swords/Factions/Goblins/Troops/Barrel/Red/Barrel_Red.png" id="24_lu6pk"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_k6its"]
+font_size = 192
+
+[node name="Node2D" type="Node2D" unique_id=1977601395]
+
+[node name="Shadows" type="Sprite2D" parent="." unique_id=719734863]
+position = Vector2(75, 46)
+texture = ExtResource("1_n0vg8")
+
+[node name="TilemapElevation" type="Sprite2D" parent="." unique_id=602621461]
+position = Vector2(354, 263)
+texture = ExtResource("2_wd7rd")
+
+[node name="TilemapFlat" type="Sprite2D" parent="." unique_id=721312673]
+position = Vector2(838, 184)
+texture = ExtResource("3_5wat7")
+
+[node name="BridgeAll" type="Sprite2D" parent="." unique_id=1874338386]
+position = Vector2(641, 472)
+texture = ExtResource("4_scyme")
+
+[node name="Water" type="Sprite2D" parent="." unique_id=1226244400]
+position = Vector2(871, 388)
+texture = ExtResource("5_0151m")
+
+[node name="Rocks01" type="Sprite2D" parent="." unique_id=1264628271]
+position = Vector2(643, 812)
+texture = ExtResource("6_me7gp")
+
+[node name="Rocks02" type="Sprite2D" parent="." unique_id=697364545]
+position = Vector2(640, 908)
+texture = ExtResource("7_tbbw6")
+
+[node name="Rocks03" type="Sprite2D" parent="." unique_id=849432518]
+position = Vector2(631, 1011)
+texture = ExtResource("8_41lms")
+
+[node name="Rocks04" type="Sprite2D" parent="." unique_id=788918894]
+position = Vector2(628, 1124)
+texture = ExtResource("9_fej0b")
+
+[node name="Foam" type="Sprite2D" parent="." unique_id=627819809]
+position = Vector2(862, 1339)
+texture = ExtResource("10_vg6np")
+
+[node name="WarriorBlue" type="Sprite2D" parent="." unique_id=834688652]
+position = Vector2(2477, 802)
+texture = ExtResource("11_ss8kk")
+
+[node name="01" type="Sprite2D" parent="." unique_id=1270855151]
+position = Vector2(787, 2451)
+texture = ExtResource("12_u3vga")
+
+[node name="02" type="Sprite2D" parent="." unique_id=1565126678]
+position = Vector2(869, 2452)
+texture = ExtResource("13_fv5yn")
+
+[node name="03" type="Sprite2D" parent="." unique_id=741240344]
+position = Vector2(1018, 2444)
+texture = ExtResource("14_a2mi1")
+
+[node name="04" type="Sprite2D" parent="." unique_id=111549921]
+position = Vector2(947, 2449)
+texture = ExtResource("15_3ec6l")
+
+[node name="05" type="Sprite2D" parent="." unique_id=1126937260]
+position = Vector2(1085, 2455)
+texture = ExtResource("16_7615t")
+
+[node name="06" type="Sprite2D" parent="." unique_id=48681645]
+position = Vector2(1155, 2457)
+texture = ExtResource("17_mgrb8")
+
+[node name="Label" type="Label" parent="." unique_id=245042323]
+offset_left = 723.0
+offset_top = 2114.0
+offset_right = 924.0
+offset_bottom = 2377.0
+text = "UI"
+label_settings = SubResource("LabelSettings_k6its")
+
+[node name="TorchBlue" type="Sprite2D" parent="." unique_id=168960792]
+position = Vector2(3034, 3773)
+texture = ExtResource("18_3vkip")
+
+[node name="TorchPurple" type="Sprite2D" parent="." unique_id=888317409]
+position = Vector2(4504, 3785)
+texture = ExtResource("19_x2fgt")
+
+[node name="TorchRed" type="Sprite2D" parent="." unique_id=1607219886]
+position = Vector2(2564, 2110)
+texture = ExtResource("20_251vh")
+
+[node name="TorchYellow" type="Sprite2D" parent="." unique_id=677331179]
+position = Vector2(4515, 4863)
+texture = ExtResource("21_bh358")
+
+[node name="Dynamite" type="Sprite2D" parent="." unique_id=527686126]
+position = Vector2(3668, 2534)
+texture = ExtResource("22_bgdl8")
+
+[node name="TntRed" type="Sprite2D" parent="." unique_id=1904921149]
+position = Vector2(4038, 2154)
+texture = ExtResource("23_3f2pm")
+
+[node name="BarrelRed" type="Sprite2D" parent="." unique_id=923539041]
+position = Vector2(5432, 2250)
+texture = ExtResource("24_lu6pk")

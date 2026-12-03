@@ -1,0 +1,134 @@
+[gd_scene format=3 uid="uid://w5lopmhjt1c8"]
+
+[ext_resource type="PackedScene" uid="uid://b2yjim648nfbp" path="res://scenes/entities/enemies/enemy_base.tscn" id="1_w2s4m"]
+[ext_resource type="PackedScene" uid="uid://whprisuy1fng" path="res://scenes/misc/meat.tscn" id="2_4qhec"]
+[ext_resource type="Texture2D" uid="uid://d7cu8ie8yjjc" path="res://addons/Tiny Swords/Factions/Goblins/Troops/Torch/Red/Torch_Red.png" id="2_400rt"]
+[ext_resource type="PackedScene" uid="uid://oca8ed0s1g8k" path="res://scenes/misc/golden_meat.tscn" id="3_0p421"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4qhec"]
+atlas = ExtResource("2_400rt")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0p421"]
+atlas = ExtResource("2_400rt")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q6f1e"]
+atlas = ExtResource("2_400rt")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m8mh7"]
+atlas = ExtResource("2_400rt")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xwahj"]
+atlas = ExtResource("2_400rt")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dev3a"]
+atlas = ExtResource("2_400rt")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ketvf"]
+atlas = ExtResource("2_400rt")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_400rt"]
+atlas = ExtResource("2_400rt")
+region = Rect2(0, 192, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h6hdw"]
+atlas = ExtResource("2_400rt")
+region = Rect2(192, 192, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_paedi"]
+atlas = ExtResource("2_400rt")
+region = Rect2(384, 192, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d3v0u"]
+atlas = ExtResource("2_400rt")
+region = Rect2(576, 192, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fjv4i"]
+atlas = ExtResource("2_400rt")
+region = Rect2(768, 192, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y6psk"]
+atlas = ExtResource("2_400rt")
+region = Rect2(960, 192, 192, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w2s4m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4qhec")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0p421")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q6f1e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m8mh7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xwahj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dev3a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ketvf")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_400rt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h6hdw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_paedi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d3v0u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fjv4i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y6psk")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[node name="Goblin" unique_id=1093532400 instance=ExtResource("1_w2s4m")]
+scale = Vector2(2, 2)
+health = 20
+drop_chance = 0.2
+drop_items = Array[PackedScene]([ExtResource("2_4qhec"), ExtResource("3_0p421")])
+drop_chances = Array[float]([0.8, 0.2])
+
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=84905270]
+position = Vector2(0, -32)
+sprite_frames = SubResource("SpriteFrames_w2s4m")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.85671586
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=2052207077]
+position = Vector2(0, -11.500001)
+scale = Vector2(1.8352518, 1.8078933)
+
+[node name="FollowPlayer" parent="." index="2" unique_id=1786077516]
+speed = 0.5
+
+[node name="FloatingDamageMarker" parent="." index="3" unique_id=178079221]
+position = Vector2(0, -66)

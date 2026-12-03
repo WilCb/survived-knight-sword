@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cqj1frdaojxwe"]
+
+[ext_resource type="PackedScene" uid="uid://c3te8i1hrw1td" path="res://scenes/entities/Player/player.tscn" id="1_813cp"]
+[ext_resource type="PackedScene" uid="uid://cpkwp224x1qti" path="res://scenes/entities/enemies/Pawn/pawn.tscn" id="2_3ebtb"]
+[ext_resource type="PackedScene" uid="uid://bfm5yjfopgxo5" path="res://scenes/entities/enemies/sheep/sheep.tscn" id="3_3ebtb"]
+[ext_resource type="PackedScene" uid="uid://w5lopmhjt1c8" path="res://scenes/entities/enemies/goblin/goblin.tscn" id="4_egjq0"]
+
+[node name="TestBattle" type="Node2D" unique_id=1211923217]
+
+[node name="Player" parent="." unique_id=818140224 instance=ExtResource("1_813cp")]
+position = Vector2(232, 282)
+
+[node name="Pawn" parent="." unique_id=1093532400 instance=ExtResource("2_3ebtb")]
+position = Vector2(434, 503)
+
+[node name="Pawn2" parent="." unique_id=363116882 instance=ExtResource("2_3ebtb")]
+position = Vector2(674, 309)
+
+[node name="Sheep" parent="." unique_id=1903629470 instance=ExtResource("3_3ebtb")]
+position = Vector2(833, 494)
+
+[node name="Sheep2" parent="." unique_id=960004739 instance=ExtResource("3_3ebtb")]
+position = Vector2(738, 73)
+
+[node name="Sheep3" parent="." unique_id=1193451094 instance=ExtResource("3_3ebtb")]
+position = Vector2(-284, 91)
+
+[node name="Sheep4" parent="." unique_id=1487985105 instance=ExtResource("3_3ebtb")]
+position = Vector2(362, 825)
+
+[node name="Goblin" parent="." unique_id=1354276785 instance=ExtResource("4_egjq0")]
+position = Vector2(434, 366)
