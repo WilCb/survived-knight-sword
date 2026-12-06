@@ -136,11 +136,11 @@ func take_damage(amount: int) -> void:
 		die()
 		return
 	
-	modulate = Color.RED
+	sprite.self_modulate = Color.RED
 	var tween = create_tween()
 	tween.set_ease(Tween.EASE_IN)
 	tween.set_trans(Tween.TRANS_QUINT)
-	tween.tween_property(self, "modulate", Color.WHITE, 0.3)
+	tween.tween_property(sprite, "self_modulate", Color.WHITE, 0.3)
 
 
 func die() -> void:
