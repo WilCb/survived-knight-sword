@@ -131,6 +131,11 @@ position = Vector2(0, -5)
 
 [node name="FollowPlayer" parent="." index="2" unique_id=1786077516]
 speed = 2.0
+stop_radius = 30.0
 
 [node name="FloatingDamageMarker" parent="." index="3" unique_id=178079221]
 position = Vector2(0, -35)
+
+[node name="CollisionShape2D" parent="Hitbox" parent_id_path=PackedInt32Array(1644840476) index="0" unique_id=118240943]
+position = Vector2(0, -11)
+scale = Vector2(2.9102614, 2.9102614)

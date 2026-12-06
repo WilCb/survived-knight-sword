@@ -112,7 +112,14 @@ autoplay = "idle"
 
 [node name="CollisionShape2D" parent="." index="1" unique_id=2052207077]
 position = Vector2(0, -8)
-scale = Vector2(1.408428, 1.408428)
+scale = Vector2(1.0766226, 1.0766226)
+
+[node name="FollowPlayer" parent="." index="2" unique_id=1786077516]
+stop_radius = 40.0
 
 [node name="FloatingDamageMarker" parent="." index="3" unique_id=178079221]
 position = Vector2(0, -56)
+
+[node name="CollisionShape2D" parent="Hitbox" parent_id_path=PackedInt32Array(1644840476) index="0" unique_id=118240943]
+position = Vector2(0, -19)
+scale = Vector2(4.544062, 4.544062)

@@ -21,7 +21,6 @@ extends CharacterBody2D
 @onready var sprite: Sprite2D = $Sprite
 @onready var anim_player: AnimationPlayer = $AnimationPlayer
 @onready var hitbox: Area2D = $Hitbox
-@onready var hurtbox: Area2D = $Hurtbox
 @onready var health_progress_bar = $HealthProgressBar
 
 # Atributos
@@ -30,8 +29,9 @@ var health: int
 # Estado do jogador
 var is_attacking: bool = false
 var attack_cooldown: float = 0.0
-var hurtbox_cooldown: float = 0.0
 var ritual_cooldown: float = 0.0
+
+var tween: Tween
 
 signal meat_collected( value: int )
 
@@ -50,9 +50,6 @@ func _process(delta: float) -> void:
 	
 	update_cooldowns(delta)
 	update_animations()
-	
-	# Processar dano
-	update_hurtbox_detection(delta)
 	
 	# Processar ritual
 	update_ritual_cooldwon(delta)
@@ -102,22 +99,9 @@ func deal_damage() -> void:
 				body.take_damage(sword_damage)
 
 
-func update_hurtbox_detection(delta: float) -> void:
-	# Temporizador
-	hurtbox_cooldown -= delta
-	#print(hurtbox_cooldown)
-	if hurtbox_cooldown > 0: return
-	
-	# Frequência (2x por segundo)
-	hurtbox_cooldown = 0.5
-	
-	# Hurtbox
-	for body in hurtbox.get_overlapping_bodies():
-		if body is Enemy:
-			take_damage(body.damage)
-
-
 func update_ritual_cooldwon(delta) -> void:
+	if not ritual_scene: return
+	
 	ritual_cooldown -= delta
 	if ritual_cooldown > 0: return
 	ritual_cooldown = ritual_interval
@@ -135,13 +119,17 @@ func take_damage(amount: int) -> void:
 		health = 0 # Evita exibir HP negativo na UI, se houver
 		die()
 		return
+
+func flash_damage() -> void:
+	# cancela o tween existente e cria um novo
+	if tween and tween.is_valid():
+		tween.kill()
 	
 	sprite.self_modulate = Color.RED
-	var tween = create_tween()
+	tween = create_tween()
 	tween.set_ease(Tween.EASE_IN)
 	tween.set_trans(Tween.TRANS_QUINT)
 	tween.tween_property(sprite, "self_modulate", Color.WHITE, 0.3)
-
 
 func die() -> void:
 	GameManager.end_game()

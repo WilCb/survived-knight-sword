@@ -12,14 +12,50 @@ extends CharacterBody2D
 
 @onready var anim_enemy: AnimatedSprite2D = $AnimatedSprite2D
 @onready var floating_damage_marker: Marker2D = $FloatingDamageMarker
+@onready var hitbox: Area2D = %Hitbox
 
 var damage: int = 1
 
 var floating_damage_prefab: PackedScene
 
+var hitbox_cooldown: float = 0.0
+
 func _process(_delta: float) -> void:
 	floating_damage_prefab = preload("res://scenes/UI/floating_damage.tscn")
 	update_animations()
+	deal_damage(_delta)
+
+
+func deal_damage(_delta):
+	# Temporizador
+	hitbox_cooldown -= _delta
+	if hitbox_cooldown > 0: return
+	
+	# Frequência (2x por segundo)
+	hitbox_cooldown = 0.5
+	
+	# Hitbox
+	for body in hitbox.get_overlapping_bodies():
+		print(body)
+		if body is Player:
+			print("Player detectado")
+			body.take_damage(damage)
+			body.flash_damage()
+
+
+func update_hurtbox_detection(delta: float) -> void:
+	# Temporizador
+	hitbox_cooldown -= delta
+	#print(hitbox_cooldown)
+	if hitbox_cooldown > 0: return
+	
+	# Frequência (2x por segundo)
+	hitbox_cooldown = 0.5
+	
+	# Hurtbox
+	for body in hitbox.get_overlapping_bodies():
+		if body is Player:
+			take_damage(body.damage)
 
 
 func take_damage(amount: int) -> void:

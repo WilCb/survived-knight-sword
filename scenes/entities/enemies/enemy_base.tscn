@@ -6,10 +6,12 @@
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_3io8r"]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_u55h6"]
+
 [node name="EnemyBase" type="CharacterBody2D" unique_id=1093532400 groups=["enemies"]]
 z_index = 2
 collision_layer = 4
-collision_mask = 5
+collision_mask = 7
 motion_mode = 1
 script = ExtResource("1_4ckys")
 death_prefab = ExtResource("2_3io8r")
@@ -25,3 +27,12 @@ script = ExtResource("2_2ufvl")
 
 [node name="FloatingDamageMarker" type="Marker2D" parent="." unique_id=178079221]
 position = Vector2(0, -23)
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1644840476]
+unique_name_in_owner = true
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=118240943]
+shape = SubResource("CircleShape2D_u55h6")
+debug_color = Color(0.99, 0, 0.26399976, 0)

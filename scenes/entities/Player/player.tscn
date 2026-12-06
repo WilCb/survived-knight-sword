@@ -189,7 +189,8 @@ _data = {
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ykoo8"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_ewbqj"]
+[sub_resource type="CircleShape2D" id="CircleShape2D_txxmm"]
+radius = 15.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i5r0j"]
 bg_color = Color(0, 0, 0, 1)
@@ -200,6 +201,7 @@ bg_color = Color(1, 0, 0.101960786, 1)
 [node name="Player" type="CharacterBody2D" unique_id=818140224 groups=["player"]]
 z_index = 2
 collision_layer = 2
+collision_mask = 5
 motion_mode = 1
 script = ExtResource("1_1kbk7")
 ritual_damage = 2
@@ -233,13 +235,15 @@ shape = SubResource("CircleShape2D_ykoo8")
 debug_color = Color(0.92941177, 0.24705882, 0.25882354, 0)
 
 [node name="Hurtbox" type="Area2D" parent="." unique_id=1922355225]
+position = Vector2(0, 13.999999)
+scale = Vector2(1.288476, 1.288476)
 collision_layer = 0
 collision_mask = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=1610277513]
-position = Vector2(0, -28)
-scale = Vector2(3.149145, 3.149145)
-shape = SubResource("CircleShape2D_ewbqj")
+position = Vector2(0, -27.999996)
+scale = Vector2(2.451893, 2.451893)
+shape = SubResource("CircleShape2D_txxmm")
 debug_color = Color(0.5137255, 0.49019608, 0.80784315, 0)
 
 [node name="HealthProgressBar" type="ProgressBar" parent="." unique_id=859212443]
